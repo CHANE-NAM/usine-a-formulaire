@@ -1,0 +1,215 @@
+﻿{
+    "summary":  {
+                    "snapshotDir":  "G:\\Mon Drive\\APPLI TEST Personnalité Drive\\Projet USINE à FORMULAIRE GoogleForm\\export-onglets-csv\\SNAPSHOT_20261208_060446",
+                    "repoRoot":  "G:\\Mon Drive\\APPLI TEST Personnalité Drive\\Projet USINE à FORMULAIRE GoogleForm",
+                    "generatedAt":  "2026-12-08T06:07:17Z",
+                    "counts":  {
+                                   "total":  18,
+                                   "byType":  {
+                                                  "concat":  8,
+                                                  "markdown":  10
+                                              }
+                               },
+                    "totalSize":  1165386
+                },
+    "files":  [
+                  {
+                      "FullPath":  "G:\\Mon Drive\\APPLI TEST Personnalité Drive\\Projet USINE à FORMULAIRE GoogleForm\\export-onglets-csv\\SNAPSHOT_20261208_060446\\scripts__MOTEUR_V2_Usine_à_Tests.txt",
+                      "RelToSnapshot":  "scripts__MOTEUR_V2_Usine_à_Tests.txt",
+                      "RelToRepo":  "export-onglets-csv\\SNAPSHOT_20261208_060446\\scripts__MOTEUR_V2_Usine_à_Tests.txt",
+                      "Name":  "scripts__MOTEUR_V2_Usine_à_Tests.txt",
+                      "Extension":  ".txt",
+                      "Type":  "concat",
+                      "Length":  82066,
+                      "LastWriteUtc":  "2026-12-08T02:06:57Z",
+                      "Sha1":  "a499f7efc68cab285ca3559504aa81ef3606a5f5"
+                  },
+                  {
+                      "FullPath":  "G:\\Mon Drive\\APPLI TEST Personnalité Drive\\Projet USINE à FORMULAIRE GoogleForm\\export-onglets-csv\\SNAPSHOT_20261208_060446\\scripts__CONFIG_V2_Usine_à_Tests.txt",
+                      "RelToSnapshot":  "scripts__CONFIG_V2_Usine_à_Tests.txt",
+                      "RelToRepo":  "export-onglets-csv\\SNAPSHOT_20261208_060446\\scripts__CONFIG_V2_Usine_à_Tests.txt",
+                      "Name":  "scripts__CONFIG_V2_Usine_à_Tests.txt",
+                      "Extension":  ".txt",
+                      "Type":  "concat",
+                      "Length":  54856,
+                      "LastWriteUtc":  "2026-12-08T02:06:57Z",
+                      "Sha1":  "ad12f1cebbdfaacb3f092c2c77bb3b7bf4883ad0"
+                  },
+                  {
+                      "FullPath":  "G:\\Mon Drive\\APPLI TEST Personnalité Drive\\Projet USINE à FORMULAIRE GoogleForm\\export-onglets-csv\\SNAPSHOT_20261208_060446\\scripts__BDD_V2_Tests_Profils.txt",
+                      "RelToSnapshot":  "scripts__BDD_V2_Tests_Profils.txt",
+                      "RelToRepo":  "export-onglets-csv\\SNAPSHOT_20261208_060446\\scripts__BDD_V2_Tests_Profils.txt",
+                      "Name":  "scripts__BDD_V2_Tests_Profils.txt",
+                      "Extension":  ".txt",
+                      "Type":  "concat",
+                      "Length":  4778,
+                      "LastWriteUtc":  "2026-12-08T02:06:57Z",
+                      "Sha1":  "fc8cc1bb5dfe8ab469e4a5d53095e1020eb0ae6e"
+                  },
+                  {
+                      "FullPath":  "G:\\Mon Drive\\APPLI TEST Personnalité Drive\\Projet USINE à FORMULAIRE GoogleForm\\export-onglets-csv\\SNAPSHOT_20261208_060446\\scripts__TEMPLATE_V2_Kit_de_Traitement.txt",
+                      "RelToSnapshot":  "scripts__TEMPLATE_V2_Kit_de_Traitement.txt",
+                      "RelToRepo":  "export-onglets-csv\\SNAPSHOT_20261208_060446\\scripts__TEMPLATE_V2_Kit_de_Traitement.txt",
+                      "Name":  "scripts__TEMPLATE_V2_Kit_de_Traitement.txt",
+                      "Extension":  ".txt",
+                      "Type":  "concat",
+                      "Length":  172352,
+                      "LastWriteUtc":  "2026-12-08T02:06:58Z",
+                      "Sha1":  "b105851167ac3ddbd1cd272a9b466451fb28d204"
+                  },
+                  {
+                      "FullPath":  "G:\\Mon Drive\\APPLI TEST Personnalité Drive\\Projet USINE à FORMULAIRE GoogleForm\\export-onglets-csv\\SNAPSHOT_20261208_060446\\scripts__BIBLIOTHEQUE_TEMPLATE.txt",
+                      "RelToSnapshot":  "scripts__BIBLIOTHEQUE_TEMPLATE.txt",
+                      "RelToRepo":  "export-onglets-csv\\SNAPSHOT_20261208_060446\\scripts__BIBLIOTHEQUE_TEMPLATE.txt",
+                      "Name":  "scripts__BIBLIOTHEQUE_TEMPLATE.txt",
+                      "Extension":  ".txt",
+                      "Type":  "concat",
+                      "Length":  120544,
+                      "LastWriteUtc":  "2026-12-08T02:06:58Z",
+                      "Sha1":  "4e1fef9eaa2f7e3d0f2b346e33934b777e3f75b6"
+                  },
+                  {
+                      "FullPath":  "G:\\Mon Drive\\APPLI TEST Personnalité Drive\\Projet USINE à FORMULAIRE GoogleForm\\export-onglets-csv\\SNAPSHOT_20261208_060446\\scripts__HANDLER_V2_Web_App.txt",
+                      "RelToSnapshot":  "scripts__HANDLER_V2_Web_App.txt",
+                      "RelToRepo":  "export-onglets-csv\\SNAPSHOT_20261208_060446\\scripts__HANDLER_V2_Web_App.txt",
+                      "Name":  "scripts__HANDLER_V2_Web_App.txt",
+                      "Extension":  ".txt",
+                      "Type":  "concat",
+                      "Length":  73290,
+                      "LastWriteUtc":  "2026-12-08T02:06:58Z",
+                      "Sha1":  "f401f6b9df8f7f032a7dc0f6bef43783b7735a22"
+                  },
+                  {
+                      "FullPath":  "G:\\Mon Drive\\APPLI TEST Personnalité Drive\\Projet USINE à FORMULAIRE GoogleForm\\export-onglets-csv\\SNAPSHOT_20261208_060446\\scripts__TOOLS_Scripts_de_Snapshot.txt",
+                      "RelToSnapshot":  "scripts__TOOLS_Scripts_de_Snapshot.txt",
+                      "RelToRepo":  "export-onglets-csv\\SNAPSHOT_20261208_060446\\scripts__TOOLS_Scripts_de_Snapshot.txt",
+                      "Name":  "scripts__TOOLS_Scripts_de_Snapshot.txt",
+                      "Extension":  ".txt",
+                      "Type":  "concat",
+                      "Length":  63172,
+                      "LastWriteUtc":  "2026-12-08T02:07:01Z",
+                      "Sha1":  "4c99a1f98a1c5391caf3d9e2789bf5a365d1a38f"
+                  },
+                  {
+                      "FullPath":  "G:\\Mon Drive\\APPLI TEST Personnalité Drive\\Projet USINE à FORMULAIRE GoogleForm\\export-onglets-csv\\SNAPSHOT_20261208_060446\\scripts__TOOLING_Export_CSV.txt",
+                      "RelToSnapshot":  "scripts__TOOLING_Export_CSV.txt",
+                      "RelToRepo":  "export-onglets-csv\\SNAPSHOT_20261208_060446\\scripts__TOOLING_Export_CSV.txt",
+                      "Name":  "scripts__TOOLING_Export_CSV.txt",
+                      "Extension":  ".txt",
+                      "Type":  "concat",
+                      "Length":  9836,
+                      "LastWriteUtc":  "2026-12-08T02:07:02Z",
+                      "Sha1":  "3e7ed51bcbdbc26ef67e0095ed2e01c0169e84e8"
+                  },
+                  {
+                      "FullPath":  "G:\\Mon Drive\\APPLI TEST Personnalité Drive\\Projet USINE à FORMULAIRE GoogleForm\\export-onglets-csv\\SNAPSHOT_20261208_060446\\docs\\00_SESSION_BRIEF.md",
+                      "RelToSnapshot":  "docs\\00_SESSION_BRIEF.md",
+                      "RelToRepo":  "export-onglets-csv\\SNAPSHOT_20261208_060446\\docs\\00_SESSION_BRIEF.md",
+                      "Name":  "00_SESSION_BRIEF.md",
+                      "Extension":  ".md",
+                      "Type":  "markdown",
+                      "Length":  1283,
+                      "LastWriteUtc":  "2026-12-08T02:07:17Z",
+                      "Sha1":  "e25ab752389836ced9c3dbf50c61e03eb409fdd9"
+                  },
+                  {
+                      "FullPath":  "G:\\Mon Drive\\APPLI TEST Personnalité Drive\\Projet USINE à FORMULAIRE GoogleForm\\export-onglets-csv\\SNAPSHOT_20261208_060446\\docs\\ai\\_MOTEUR_V2_Usine_à_Tests.md",
+                      "RelToSnapshot":  "docs\\ai\\_MOTEUR_V2_Usine_à_Tests.md",
+                      "RelToRepo":  "export-onglets-csv\\SNAPSHOT_20261208_060446\\docs\\ai\\_MOTEUR_V2_Usine_à_Tests.md",
+                      "Name":  "_MOTEUR_V2_Usine_à_Tests.md",
+                      "Extension":  ".md",
+                      "Type":  "markdown",
+                      "Length":  82199,
+                      "LastWriteUtc":  "2026-12-08T02:07:16Z",
+                      "Sha1":  "f44f1ddf7b33053034d6e1ba49b7f0798fc89d5f"
+                  },
+                  {
+                      "FullPath":  "G:\\Mon Drive\\APPLI TEST Personnalité Drive\\Projet USINE à FORMULAIRE GoogleForm\\export-onglets-csv\\SNAPSHOT_20261208_060446\\docs\\ai\\_CONFIG_V2_Usine_à_Tests.md",
+                      "RelToSnapshot":  "docs\\ai\\_CONFIG_V2_Usine_à_Tests.md",
+                      "RelToRepo":  "export-onglets-csv\\SNAPSHOT_20261208_060446\\docs\\ai\\_CONFIG_V2_Usine_à_Tests.md",
+                      "Name":  "_CONFIG_V2_Usine_à_Tests.md",
+                      "Extension":  ".md",
+                      "Type":  "markdown",
+                      "Length":  54931,
+                      "LastWriteUtc":  "2026-12-08T02:07:16Z",
+                      "Sha1":  "9a556d7aab256cdfab92b927fbaba51c694f14a1"
+                  },
+                  {
+                      "FullPath":  "G:\\Mon Drive\\APPLI TEST Personnalité Drive\\Projet USINE à FORMULAIRE GoogleForm\\export-onglets-csv\\SNAPSHOT_20261208_060446\\docs\\ai\\_BDD_V2_Tests_Profils.md",
+                      "RelToSnapshot":  "docs\\ai\\_BDD_V2_Tests_Profils.md",
+                      "RelToRepo":  "export-onglets-csv\\SNAPSHOT_20261208_060446\\docs\\ai\\_BDD_V2_Tests_Profils.md",
+                      "Name":  "_BDD_V2_Tests_Profils.md",
+                      "Extension":  ".md",
+                      "Type":  "markdown",
+                      "Length":  4795,
+                      "LastWriteUtc":  "2026-12-08T02:07:16Z",
+                      "Sha1":  "fd85769b9cae56f61289fded97ba4dfdbd67008e"
+                  },
+                  {
+                      "FullPath":  "G:\\Mon Drive\\APPLI TEST Personnalité Drive\\Projet USINE à FORMULAIRE GoogleForm\\export-onglets-csv\\SNAPSHOT_20261208_060446\\docs\\ai\\_TEMPLATE_V2_Kit_de_Traitement.md",
+                      "RelToSnapshot":  "docs\\ai\\_TEMPLATE_V2_Kit_de_Traitement.md",
+                      "RelToRepo":  "export-onglets-csv\\SNAPSHOT_20261208_060446\\docs\\ai\\_TEMPLATE_V2_Kit_de_Traitement.md",
+                      "Name":  "_TEMPLATE_V2_Kit_de_Traitement.md",
+                      "Extension":  ".md",
+                      "Type":  "markdown",
+                      "Length":  172601,
+                      "LastWriteUtc":  "2026-12-08T02:07:16Z",
+                      "Sha1":  "4891934971c7064df091ffb92bfa558c049c68fb"
+                  },
+                  {
+                      "FullPath":  "G:\\Mon Drive\\APPLI TEST Personnalité Drive\\Projet USINE à FORMULAIRE GoogleForm\\export-onglets-csv\\SNAPSHOT_20261208_060446\\docs\\ai\\_BIBLIOTHEQUE_TEMPLATE.md",
+                      "RelToSnapshot":  "docs\\ai\\_BIBLIOTHEQUE_TEMPLATE.md",
+                      "RelToRepo":  "export-onglets-csv\\SNAPSHOT_20261208_060446\\docs\\ai\\_BIBLIOTHEQUE_TEMPLATE.md",
+                      "Name":  "_BIBLIOTHEQUE_TEMPLATE.md",
+                      "Extension":  ".md",
+                      "Type":  "markdown",
+                      "Length":  120746,
+                      "LastWriteUtc":  "2026-12-08T02:07:16Z",
+                      "Sha1":  "1ba41856768080cc9bd07f4c882aa48ac9ff6d1a"
+                  },
+                  {
+                      "FullPath":  "G:\\Mon Drive\\APPLI TEST Personnalité Drive\\Projet USINE à FORMULAIRE GoogleForm\\export-onglets-csv\\SNAPSHOT_20261208_060446\\docs\\ai\\_HANDLER_V2_Web_App.md",
+                      "RelToSnapshot":  "docs\\ai\\_HANDLER_V2_Web_App.md",
+                      "RelToRepo":  "export-onglets-csv\\SNAPSHOT_20261208_060446\\docs\\ai\\_HANDLER_V2_Web_App.md",
+                      "Name":  "_HANDLER_V2_Web_App.md",
+                      "Extension":  ".md",
+                      "Type":  "markdown",
+                      "Length":  73365,
+                      "LastWriteUtc":  "2026-12-08T02:07:17Z",
+                      "Sha1":  "a55db285a507626ab6d3976490f61cdc042b6f03"
+                  },
+                  {
+                      "FullPath":  "G:\\Mon Drive\\APPLI TEST Personnalité Drive\\Projet USINE à FORMULAIRE GoogleForm\\export-onglets-csv\\SNAPSHOT_20261208_060446\\docs\\ai\\_TOOLS_Scripts_de_Snapshot.md",
+                      "RelToSnapshot":  "docs\\ai\\_TOOLS_Scripts_de_Snapshot.md",
+                      "RelToRepo":  "export-onglets-csv\\SNAPSHOT_20261208_060446\\docs\\ai\\_TOOLS_Scripts_de_Snapshot.md",
+                      "Name":  "_TOOLS_Scripts_de_Snapshot.md",
+                      "Extension":  ".md",
+                      "Type":  "markdown",
+                      "Length":  63204,
+                      "LastWriteUtc":  "2026-12-08T02:07:17Z",
+                      "Sha1":  "6831371e7868353765adc66f667992b39922e346"
+                  },
+                  {
+                      "FullPath":  "G:\\Mon Drive\\APPLI TEST Personnalité Drive\\Projet USINE à FORMULAIRE GoogleForm\\export-onglets-csv\\SNAPSHOT_20261208_060446\\docs\\ai\\_TOOLING_Export_CSV.md",
+                      "RelToSnapshot":  "docs\\ai\\_TOOLING_Export_CSV.md",
+                      "RelToRepo":  "export-onglets-csv\\SNAPSHOT_20261208_060446\\docs\\ai\\_TOOLING_Export_CSV.md",
+                      "Name":  "_TOOLING_Export_CSV.md",
+                      "Extension":  ".md",
+                      "Type":  "markdown",
+                      "Length":  9845,
+                      "LastWriteUtc":  "2026-12-08T02:07:17Z",
+                      "Sha1":  "2598ec3baaecb5be4f639d3b43162d407e906f8a"
+                  },
+                  {
+                      "FullPath":  "G:\\Mon Drive\\APPLI TEST Personnalité Drive\\Projet USINE à FORMULAIRE GoogleForm\\export-onglets-csv\\SNAPSHOT_20261208_060446\\docs\\etat\\etat_projet.md",
+                      "RelToSnapshot":  "docs\\etat\\etat_projet.md",
+                      "RelToRepo":  "export-onglets-csv\\SNAPSHOT_20261208_060446\\docs\\etat\\etat_projet.md",
+                      "Name":  "etat_projet.md",
+                      "Extension":  ".md",
+                      "Type":  "markdown",
+                      "Length":  1523,
+                      "LastWriteUtc":  "2026-12-08T02:07:17Z",
+                      "Sha1":  "58ce256ca9020b409351df423e59ae491da42dff"
+                  }
+              ]
+}
